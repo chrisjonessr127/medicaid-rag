@@ -1,0 +1,25 @@
+Title: Maryland Long-Term Care Spend-Down Strategies and Compliance Guide (2026)
+Source-Type: MDH_Guidance
+Effective-Date: 2026-07-01
+
+Disclaimer: Educational regulatory summary — not legal, financial, or eligibility advice.
+
+Permissible Compliant Spend-Down Expenditures (Before the 1st of the Target Month):
+When an applicant's countable resources exceed $2,500 (single) or their protected couple limit ($2,500 plus 2026 CSRA of $32,532 to $162,660), funds must be reduced below the limit prior to 12:01 AM on the first day of the application month through fair-market-value expenditures for the applicant's or community spouse's own benefit:
+- Private-Pay Care Costs: Paying skilled nursing facility charges, assisted living fees, or Medicare Days 21–100 SNF copays ($217/day in 2026).
+- Legitimate Debts and Mortgages: Paying off credit cards, auto loans, mortgages, home equity lines, property taxes, or utility arrears owed by the applicant or spouse.
+- Irrevocable Burial and Funeral Planning: Purchasing an irrevocable prepaid funeral contract, irrevocable burial trust, cemetery plot, marker, or vault (excluded under COMAR 10.09.24.08).
+- Medical, Dental, Vision, and Hearing Expenses: Paying uncovered medical bills, dentures, hearing aids, eyeglasses, wheelchairs, walkers, or medical supplies.
+- Primary Residence Repairs and Accessibility Modifications: Roof replacement, HVAC repairs, bathroom grab bars, stair lifts, ramps, or appliance replacements on an exempt primary residence.
+- Vehicle Repair or Exempt Vehicle Purchase: Repairing or upgrading the applicant's or community spouse's one excluded motor vehicle.
+- Legal and Elder Law Fees: Paying attorney fees for Medicaid planning, Power of Attorney (POA) execution, guardianship, or estate documents.
+
+Prohibited / Penalty-Triggering Uncompensated Transfers (Avoid Within 60-Month Look-Back):
+Under COMAR 10.09.24.08-1, the following actions trigger a 5-year look-back penalty calculated at $12,501/month ($411/day) in 2026:
+- Cash Gifts or Charitable Donations: Giving cash, checks, or holiday/wedding gifts to family members, friends, or charities without fair-market value received in return.
+- Below-Market Real Estate or Vehicle Sales: Selling a house, land, or car to a relative for $1 or less than appraised fair market value.
+- Adding a Non-Spouse Joint Owner Who Withdraws Funds: Adding an adult child to a bank account or deed does not automatically protect assets; withdrawals by the co-owner for their own use are treated as uncompensated gifts.
+- Informal Family Caregiver Reimbursements: Paying a relative for caregiving or personal assistance without a formal, notarized, prospective written caregiver agreement executed BEFORE services are performed and billed at reasonable market rates.
+
+First-of-Month Balance Timing Rule:
+Countable balances are checked strictly as of the 1st day of the month for which Medicaid coverage is requested. A check written on the 28th of the prior month that has not cleared the bank by the 1st of the application month can leave the applicant over the $2,500 threshold and delay eligibility by an entire month. Always obtain a verified bank transaction printout showing balances through the 1st day of the application month.

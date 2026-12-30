@@ -1,0 +1,40 @@
+Title: CMS Medicare Part A SNF, Medigap & Maryland Medical Assistance Categories (2026)
+Source-Type: CMS_Federal
+Effective-Date: 2026-01-01
+
+Disclaimer: Public-domain educational summary of federal Medicare SNF/Medigap benefits and Maryland Medical Assistance program categories — not official CMS or MDH advice.
+
+2026 Medicare Part A Skilled Nursing Facility (SNF) Coverage:
+- Days 1-20: $0 copayment per day.
+- Days 21-100: $217 copayment per day (2026 rate).
+- Beyond Day 100: No Medicare Part A SNF benefit; stay transitions to LTC Medicaid or private pay. Must meet Medicare skillable-need criteria.
+- 60-Day Break in Service Rule: If a patient discharges and is later readmitted, the 100-day skilled nursing benefit period does NOT restart unless there has been a full 60-day break in service.
+
+Medicare Advantage, VA Benefits, and Facility Payment Plans:
+- Medicare Advantage: Days 1-20 are typically $0; Days 21-100 vary by plan, up to $217/day. Verify exact plan terms.
+- VA Health Benefits: VA health benefits and Medicare are separate and VA generally does not pay Medicare deductibles, copayments, or coinsurance.
+- Typical SNF Payment Plans: Many skilled nursing facilities offer structured 12-month and 18-month payment plans for copayment balances arranged through the Business Office upon first statement.
+
+Mandatory Medicare Parts A & B Enrollment:
+- LTC Medicaid recipients age 65+ or disabled for at least 24 months must pursue Medicare Part A and Part B enrollment.
+- Required demographic data includes City and State of Birth.
+- Primary enrollment channels: online at www.medicare.gov, by calling the national SSA phone line at (800) 772-1213, or through a local Social Security Administration office.
+
+Maryland Medical Assistance Program Categories:
+- Long-Term Care (LTC) Medicaid: Institutional nursing facility or waiver coverage based on countable assets and post-eligibility income contribution.
+- Qualified Medicare Beneficiary (QMB): Helps cover Medicare hospital, SNF, and physician copayments and pays Part B/Part D premiums. Income-based; QMB cannot serve as primary insurance under standard SNF admission terms.
+- Community Medical Assistance (Community MA): Helps cover hospital, SNF, and doctor copays and Part B/D premiums; can admit for stays under 30 days as primary insurance with an approved level-of-care Form 3871.
+- Specified Low-Income Medicare Beneficiary (SLMB): Pays Medicare Part B and Part D premiums ONLY. Does NOT cover hospital, SNF, or physician copayments; a full LTC Medicaid application is required for copayment assistance.
+- Verification Tip (EVS): Always verify whether an applicant receives HUD Housing, Energy Assistance, or SNAP (Food Stamps), as certain public assistance products do not display directly on EVS (Eligibility Verification System).
+
+Medicare Supplement Insurance (Medigap) Standard Plans Comparison Chart:
+- Medicare Part A coinsurance and hospital costs (up to 365 extra days): Plans A, B, C, D, F, G, K, L, M, and N cover 100%.
+- Medicare Part B coinsurance or copayment: Plans A, B, C, D, F, G, and M cover 100%; Plan K covers 50%; Plan L covers 75%; Plan N covers 100% (except copays up to $20 for office visits and up to $50 for ER visits not resulting in inpatient admission).
+- Blood (first 3 pints): Plans A, B, C, D, F, G, M, and N cover 100%; Plan K covers 50%; Plan L covers 75%.
+- Part A hospice care coinsurance or copayment: Plans A, B, C, D, F, G, M, and N cover 100%; Plan K covers 50%; Plan L covers 75%.
+- Skilled Nursing Facility (SNF) care coinsurance (Days 21-100): Plans A and B cover 0%; Plans C, D, F, G, I, J, M, and N cover 100%; Plan K covers 50%; Plan L covers 75%.
+- Part A deductible: Plan A covers 0%; Plans B, C, D, F, G, and N cover 100%; Plans K and M cover 50%; Plan L covers 75%.
+- Part B deductible: Plans C and F cover 100%; all other plans cover 0%.
+- Part B excess charges: Plans F and G cover 100%; all other plans cover 0%.
+- Foreign travel emergency (up to plan limits): Plans C, D, F, G, M, and N cover 80%; Plans A, B, K, and L cover 0%.
+- Annotations: Plan J is equivalent to Plan F; High-Deductible Plan F requires meeting the annual deductible first; Plans K and L pay 100% after meeting annual out-of-pocket limits and Part B deductible.

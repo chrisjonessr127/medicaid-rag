@@ -12,6 +12,8 @@ secrets/
 *.key
 *.pem
 *.log
+*.pid
+*.deb
 *.sql
 *.tar
 *.tar.gz

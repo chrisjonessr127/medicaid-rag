@@ -1,45 +1,60 @@
-# Local RAG — Fully Fictional Demonstration
+# Maryland LTC Medicaid RAG Assistant v2
 
-Local, CPU-capable RAG prototype built with Ollama, PostgreSQL/pgvector and Streamlit.
-The repository contains **no employer or facility documents** on its current branch.
-All new demonstration data is generated locally, labeled fictional and ignored by Git.
-This is not health, legal, insurance, government, or eligibility advice.
+A fully local, air-gapped Retrieval-Augmented Generation (RAG) and deterministic calculation workspace for exploring **public Maryland Long-Term Care (LTC) Medicaid rules (`COMAR 10.09.24` / `DHR/FIA 9709`)** and **Federal Medicare/Medigap SNF benefits**.
 
-## Ubuntu WSL quick start (run inside repository root)
+> **Disclaimer:** Educational software and public-domain regulatory summaries — **not** legal, financial, healthcare, insurance, or eligibility advice. The public repository contains **no employer, facility, or patient records** on `main` (local private documents live in gitignored `data/`). Always verify current thresholds with Maryland MDH and your local DSS.
 
-1. Install Docker Desktop with WSL integration **or** Podman Compose. Start the engine.
-2. Create the Python environment and install dependencies:
+## Architecture & Stack
+- **Frontend (`chat_ui.py`):** 4-tab Streamlit UI with optional `hmac.compare_digest` passcode gate, quick prompts, SSN (`XXX-XX-XXXX`) input blocker, live retrieval scores, and local document uploader.
+- **Hybrid Search Engine (`rag_core.py`):** Single-query PostgreSQL **Reciprocal Rank Fusion (RRF)** combining:
+  - **Dense Vector Search:** `pgvector` HNSW cosine similarity (`nomic-embed-text`, 768-dim)
+  - **Lexical Full-Text Search:** PostgreSQL `tsvector` + GIN index preserving exact codes (`COMAR 10.09.24.08-1`, `DHR/FIA 9709`, `Form 3871`, `QMB`, `SLMB`) and Medigap plan letters
+  - **Authority Weighting:** Prioritizes `COMAR` > `MDH_Guidance`/`CMS_Federal` > `Facility_SOP` > `Web_Sync`
+- **Multi-Format Ingestion (`ingest.py`):** Contextual chunking with document/section/authority/effective-date headers across `.txt`, `.md`, `.pdf` (`pypdf`), and `.docx` (`python-docx`, including tables), loaded via atomic zero-downtime blue/green table swap with generation IDs. Automatically ingests local gitignored `data/` if populated, otherwise falls back to public `reference_corpus/`.
+- **Web Sync (`sync_official.py`):** Strips page chrome, saves SHA-256-tracked snapshots into `data/synced/`, and triggers unified `ingest.py` so synced rules are never wiped.
+- **Deterministic Calculators (`calculators.py` + `constants_2026.json`):** Zero-LLM-math tools for 2026 spend-down/CSRA (`$2,500` single, `$32,532`–`$162,660` CSRA, `$1,500` whole-life face-value threshold, `$752,000` MD home equity limit), `$109` PNA patient liability, 60-month look-back penalty (`$12,501/mo` / `$411/day`), SNF Days 1–100+ copays (`$217/day`) with 60-day break-in-service check and Medigap Plans A–N, and downloadable checklist builder.
+- **Database (`compose.yaml`):** Rootless Podman or Docker `pgvector/pgvector:pg16` bound strictly to `127.0.0.1:5432` with credentials in ignored `.env`.
+- **LLM Inference:** Local Ollama (`temperature=0.0`, `num_ctx=8192`, `think=False` auto-enabled for `qwen3*` models).
 
+## Quick Start (Air-Gapped Local Mode)
+1. Copy `.env.example` to `.env` and set strong random values for `POSTGRES_PASSWORD` and `APP_ACCESS_PASSCODE`.
+2. Create a Python virtual environment and install dependencies:
+   ```bash
    python3 -m venv .venv
    source .venv/bin/activate
    python -m pip install -r requirements.txt
+   ```
+3. Start the database and ingest either the bundled public `reference_corpus/` (default when `data/` is empty) or your own local documents placed in gitignored `data/` (or generate synthetic demo files via `python generate_demo_data.py`):
+   ```bash
+   podman-compose up -d   # or: docker compose up -d
+   python ingest.py       # optional: --data-dir reference_corpus
+   ```
+4. Launch locally (stays in the foreground so WSL2 stays alive; no public tunnel opened):
+   ```bash
+   ./start_manual.sh
+   ```
+   Open `http://localhost:8501`. Press `Ctrl+C` or run `./stop_manual.sh` to stop.
 
-3. Run `python generate_demo_data.py` to create 8 fake policy documents.
-4. Run `docker compose up -d` (or `podman-compose up -d`). The Postgres image is downloaded once.
-5. Ensure Ollama is running on the localhost URL recorded in `.env`. Pull models:
+### Optional Notes
+- **AMD Radeon iGPU on Windows + Ollama `0.40+`:** Ollama may log a benign ROCm probe warning and drop integrated Vulkan GPUs unless User env vars `OLLAMA_IGPU_ENABLE=1` and `OLLAMA_VULKAN=1` are set before starting Ollama.
+- **Passcode-Gated Remote / LAN Modes:**
+  - `./start_manual.sh --lan` — binds to `0.0.0.0:8501` with `REQUIRE_AUTH=true`.
+  - `./start_manual.sh --tunnel` — named Cloudflare Zero Trust tunnel using `CLOUDFLARE_TUNNEL_TOKEN` with `REQUIRE_AUTH=true`.
+  - `./start_manual.sh --quick-tunnel` — temporary opt-in `trycloudflare.com` URL with `REQUIRE_AUTH=true` unconditionally enforced.
 
-   ollama pull nomic-embed-text
-   ollama pull llama3.2
+## CLI, Testing & Evaluation
+```bash
+# CLI query (supports --json, --top-k, --model, --source-type)
+python query.py "What is the 2026 Maryland minimum and maximum CSRA?"
 
-6. Run `python ingest.py` then `python query.py 'When is a demo application acknowledged?'`.
-7. Start the UI: `streamlit run chat_ui.py --server.address 127.0.0.1`.
-   Open http://localhost:8501 on the same machine.
-8. Unit checks: `python -m unittest discover -s tests -v`.
+# Unit tests (calculators, PDF/DOCX parsing, SSN guard, auth, demo checks)
+python -m unittest discover -s tests -v
 
-### Windows-host Ollama with WSL2
+# 25-question golden RAG evaluation suite (writes eval/latest_report.md)
+python eval.py
+```
 
-If Ollama is running on Windows rather than Ubuntu, update `OLLAMA_HOST` in your
-ignored `.env` to a Windows-host URL **that you have verified works from WSL2**.
-Depending on WSL networking mode, localhost or the Windows host gateway may work.
-Do not publish the Ollama API to the public Internet.
-
-## Operational safety
-
-- New isolated database volume: `medicaid_rag_synthetic_demo_pgdata`; **old database volume is untouched**.
-- Database listens on `127.0.0.1:55432` only; credentials are randomized in ignored `.env`.
-- The demo ingestion only reads `data/demo_*.txt` with a mandatory fictional banner.
-- Every new embedding is generated **before** an atomic delete/replace transaction.
-- No public tunnel or external-site synchronization is enabled by the startup scripts.
-- Model downloads require Internet; inference uses the configured Ollama endpoint.
-- Generated data is not committed, and tests are included. This is still a developer demo, not a production/compliance-certified system.
-- Any previously published employer documents may remain in **older Git history**. Editing files on `main` does not purge that history or copies downloaded by others.
+## Security & Privacy
+- Never commit `.env`, `/data/`, `*.log`, `*.pid`, or real patient/employer records.
+- Raw SSNs (`XXX-XX-XXXX`) are blocked in both `query.py` and `chat_ui.py`.
+- Older Git history may still retain files removed in earlier commits; editing files on `main` does not rewrite past history.

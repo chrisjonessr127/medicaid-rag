@@ -1,0 +1,38 @@
+Title: Code of Maryland Regulations (COMAR 10.09.24) - LTC Medical Assistance Eligibility
+Source-Type: COMAR
+Effective-Date: 2026-07-01
+
+Disclaimer: Educational regulatory summary — not legal, medical, insurance, or eligibility advice. Always verify current thresholds with the Maryland Department of Health (MDH) and local Department of Social Services (DSS).
+
+COMAR 10.09.24.04 — Technical Eligibility and Mandatory Pursuit of Other Benefits:
+To be eligible for Maryland Medical Assistance (Medicaid), an applicant must be a resident of Maryland and a U.S. citizen or qualified alien. Applicants must also apply for and pursue all available third-party benefits and income sources, including Medicare Part A and Part B (when age 65+ or disabled 24+ months), Social Security, pensions, and Veterans Administration (VA) benefits.
+
+COMAR 10.09.24.07 — Income Eligibility and Medically Needy Spend-Down Pathway:
+Maryland operates a Medically Needy pathway for institutional Long-Term Care (LTC) Medicaid. Unlike "income cap" states, Maryland does NOT require a Miller Trust or Qualifying Income Trust (QIT) solely because an applicant's gross monthly income exceeds a fixed cap. When the applicant's monthly nursing facility cost of care exceeds their countable income, they may qualify through the institutional spend-down pathway and contribute their available monthly income toward the cost of care (patient liability / share of cost) after allowable deductions.
+
+COMAR 10.09.24.08 — Countable vs. Exempt Resources and Asset Limits:
+- Single Applicant Countable Resource Limit: $2,500. Countable resources are evaluated at 12:01 AM on the first day of the month for which Medicaid coverage is requested.
+- Primary Residence and Maryland Home Equity Limit: A primary residence is generally excluded as a countable asset while a community spouse, a minor child (under age 21), or a blind or permanently disabled child legally resides there, or when the applicant intends to return home. In Maryland, if no exempt relative resides in the home, the applicant's home equity interest must not exceed $752,000 (2026 MDH Schedule MA-10 limit).
+- Vehicles: One motor vehicle is excluded regardless of value when used for transportation of the applicant or household member.
+- Life Insurance Policies: Term life insurance policies (no cash value) are excluded. Whole life insurance policies are evaluated by combined total face value: if the combined face value of all whole life policies is $1,500 or less, their cash surrender value is excluded; if the combined total face value exceeds $1,500, the entire cash surrender value of those policies is counted as a liquid resource toward the $2,500 limit.
+- Burial and Funeral Assets: Irrevocable burial trusts and irrevocable prepaid funeral contracts are excluded. Revocable burial funds designated specifically for burial expenses are exempt only up to $1,500 per person (reduced by the face value of any excluded life insurance policies).
+- Retirement, Checking, Savings, and Investment Accounts: Checking, savings, money market accounts, CDs, stocks, bonds, brokerage accounts, and non-exempt IRAs/401(k)s are generally countable unless specifically excluded under state rules.
+
+COMAR 10.09.24.08-1 — 60-Month (5-Year) Look-Back and Asset Transfer Penalty Rules:
+Maryland enforces a 60-month (5-year) look-back period for institutionalized LTC Medicaid applicants. The local Department of Social Services (DSS) reviews bank statements, financial records, real estate deeds, and tax returns covering the 60 months immediately preceding the application date to identify any disposal or transfer of assets for less than fair market value (uncompensated transfers, including gifts, below-market sales, or certain trust transfers).
+- 2026 Penalty Divisor: The uncompensated value of non-exempt transfers is divided by Maryland's average monthly private-pay nursing facility rate to calculate the ineligibility penalty period. The 2026 Maryland monthly penalty divisor is $12,501 per month, and the daily penalty divisor is $411 per day.
+- When the Penalty Clock Starts (Critical Rule): A transfer penalty period does NOT begin on the date the gift was made. Under federal Deficit Reduction Act rules implemented through COMAR 10.09.24.08-1, the penalty clock begins only when the applicant is (1) institutionalized in a skilled nursing facility receiving long-term care services, (2) otherwise eligible for Medicaid (including countable assets below $2,500), and (3) has submitted an application for LTC Medical Assistance.
+- Exempt Transfers (No Penalty): Assets may generally be transferred without penalty to: (a) a spouse (community spouse), (b) a minor, blind, or permanently disabled child (or trust for their sole benefit), (c) an adult caregiver child who resided in the applicant's home for at least two consecutive years immediately prior to institutionalization and provided care that delayed nursing home placement, or (d) a sibling with an equity interest who resided in the home for at least one year immediately before institutionalization.
+
+COMAR 10.09.24.10 — Institutional Post-Eligibility Patient Liability (Share of Cost):
+Once eligible for institutionalized LTC Medicaid, a resident must contribute their gross monthly income toward the cost of nursing facility care, minus allowable deductions:
+- Personal Needs Allowance (PNA): Effective July 1, 2026, Maryland's individual Personal Needs Allowance is $109 per month ($218 per month for qualifying institutionalized couples). The prior rate in effect from July 1, 2025 through June 30, 2026 was $106 per month ($212 for couples). PNA is adjusted annually each July 1 (capped at 5% per year).
+- Health Insurance Premiums: Non-Medicaid-paid Medicare Part B, Part D, Medigap/supplemental, or other qualified health insurance premiums are deducted from patient liability.
+- Spousal / Family Income Allowances: Approved monthly maintenance needs allowances redirected to a community spouse (see COMAR 10.09.24.10-1) or eligible dependent family members.
+- Uncovered Medical Expenses: Qualifying necessary medical or remedial care expenses not covered by Medicaid or third-party insurance.
+
+COMAR 10.09.24.10-1 — Spousal Impoverishment Standards (2026 CSRA and MMMNA):
+When one spouse enters a nursing facility (institutionalized spouse) and the other spouse remains living in the community (community spouse), Maryland applies federal and state spousal impoverishment protections:
+- Institutionalized Spouse Individual Asset Limit: $2,500 in countable resources.
+- 2026 Community Spouse Resource Allowance (CSRA): Minimum CSRA floor is $32,532; maximum CSRA ceiling is $162,660. Generally, the community spouse keeps 50% of the couple's combined countable snapshot assets, subject to the $32,532 floor and $162,660 ceiling. Combined protected assets including the applicant's $2,500 range from $35,032 at the minimum floor up to $165,160 at the maximum ceiling.
+- 2026 Minimum Monthly Maintenance Needs Allowance (MMMNA): Effective July 1, 2026 through June 30, 2027, the minimum MMMNA is $2,705.00 per month ($2,643.75 per month from January 1, 2026 through June 30, 2026). The maximum MMMNA ceiling for calendar year 2026 is $4,066.50 per month (available with documented excess shelter expenses or fair hearing order). If the community spouse's own monthly income is below their approved MMMNA, income may be shifted from the institutionalized spouse to make up the shortfall.
